@@ -12,7 +12,7 @@ I'm assuming that you already know how to use the Arduino IDE and can upload cod
 Uploading to the Arduino
 ------------------------
 
-Donwload the project file (Mouse_Jiggler.ino) and upload the code as you normally would. Keep settings as per normal. I'm using a Uno R3 and it works just fine. No need for any libraries too. 
+Download the project file (Mouse_Jiggler.ino) and upload the code as you normally would. Keep settings as per normal. I'm using a Uno R3 and it works just fine. No need for any libraries too. 
 In case of any issues, do let me know so that I may rectify them as soon as possible.
 
 Flashing the firmware
@@ -50,7 +50,7 @@ FAQ
 ===
 
 1. How to make the cursor move more/less frequently?
-   Change this line in the code to whateber number you like (1500 = 1.5 seconds):
+   Change this line in the code to whatever number you like (1500 = 1.5 seconds):
    delay(1500);
 2. FLIP giving the error 'AtLibUsbDfu.dll not found'.
    Lookup the .dll file on the internet and install it (I used dll-files.com). It is recommended to use the same site as I did, as the wrong .dlls can cause big problems. Copy the file into your install folder. If you 
@@ -75,6 +75,6 @@ FAQ
    those without HID capabilities), do credit me.
 
 6. Can I use this in my video?
-   Yes. Do credit me, thgough.
+   Yes. Do credit me, though.
    
 
